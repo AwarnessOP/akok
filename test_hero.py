@@ -21,3 +21,7 @@ def test_cart_len(cart):          # сол деректер, екінші тес
 
 def test_cart_not_empty(cart):    # және үшіншісі
     assert len(cart) > 0
+
+def test_apply_discount():
+    assert apply_discount(100, 10) == 90
+    
